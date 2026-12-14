@@ -1,5 +1,6 @@
 .git-backup/
 DeepFakeDetection/
+DeepFakeDetection.zip
 __pycache__/
 *.pyc
 .venv/

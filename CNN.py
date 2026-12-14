@@ -18,16 +18,16 @@ from torch.utils.data import DataLoader, Dataset
 from torchvision import models, transforms
 
 # ----------------------------------------------------------------------
-# Settings you can tweak
+# Model settings
 # ----------------------------------------------------------------------
-N_PER_CLASS = 4000      # images per class (raise if your laptop can handle it)
-IMG_SIZE = 128          # 128 is fast on CPU; try 160 or 224 if you have time/GPU
+N_PER_CLASS = 4000     
+IMG_SIZE = 128          
 BATCH_SIZE = 32
 EPOCHS = 10
 LR = 3e-4
-USE_PRETRAINED = True   # False = your own small CNN (now with BatchNorm)
-FREEZE_BACKBONE = False # True = only train the final layer (much faster, lower accuracy)
-NUM_WORKERS = 2         # set to 0 if you hit multiprocessing errors on Windows
+USE_PRETRAINED = True  
+FREEZE_BACKBONE = False 
+NUM_WORKERS = 2         
 SEED = 42
 
 BASE_DIR = Path(__file__).resolve().parent
