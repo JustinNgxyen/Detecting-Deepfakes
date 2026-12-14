@@ -30,6 +30,7 @@ files can be placed in Google Colab and ran using the steps there.
 Deepfakes are an increasingly common occurrence in the wake of advanced artificial intelligence. The ability to quickly generate or alter images using artificial intelligence has made it
 difficult to detect and stop. Various computer vision models are used to compare their effectiveness at detecting deepfakes. This includes Convolutional Neural Network, Vision Transformer, Fourier Transform, JPEG Compression Artifact
 Detection, Local Binary Pattern, and Generative Adversarial Networks. 
+# Please read Final Report for full results
 
 # Contributors
 CNN, VIT: Justin Nguyen
